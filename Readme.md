@@ -14,10 +14,10 @@ In walking object, a person is moving across line of sight in same room.
 - About 95% of static channel power suppressed.
 - 3.6x higher residual dynamic power during human motion.
 
-[Synchronization](Figures/Walking_Room_synchronization.png)
-[Fit comparison](Figures/Same_reference_fit_comparison.png)
-[Clutter removal](Figures/Range_time_before_after_ECA.png)
-[Micro-Doppler](Figures/Micro_Doppler_spectrogram.png)
+![Synchronization](Figures/Walking_Room_synchronization.png)
+![Fit comparison](Figures/Same_reference_fit_comparison.png)
+![Clutter removal](Figures/Range_time_before_after_ECA.png)
+![Micro-Doppler](Figures/Micro_Doppler_spectrogram.png)
 
 ## Limitations
 - Two separate half-band fits give lower RMS than the common fit used here.
