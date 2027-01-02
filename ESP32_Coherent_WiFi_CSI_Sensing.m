@@ -800,7 +800,7 @@ fprintf('\nSaved complete synchronization, range, ECA and Doppler results in:\n%
 %% 32-packet range-Doppler maps at selected times
 load(fullfile(pwd, 'FullBand_Hamming__Figures', 'ESP32_full_processing.mat'));
 
-tBursts = [9.5, 19, 30]; % Burst center times (seconds)
+tBursts = [2, 5, 15]; % Burst center times (seconds)
 t = DP(2).t(:); % Walking person timestamps
 Hdyn = E(2).hDynamicCentered; % Dynamic CIR after ECA (P x Q)
 rangeView = abs(n) <= 8; % Range display: -60 m to +60 m
